@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(37, 10, 10);
+}
+header {
+  background-color: navajowhite;
+}
+.f-div {
+  display: flex;
+  justify-content: space-between;
+  background-color: navajowhite;
+  gap: 15px;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  width: 80%;
+}
+
+.s-div {
+  display: flex;
+  gap: 100px;
+  border: none;
+}
+
+.button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 8px;
+  text-align: center;
+  font-size: 8px;
+}
+header {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+#option{
+ color: rgb(37, 10, 10);
+  background-color:  navajowhite;
+  border: 1px;
+  border: none;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 70px;
+} ;
+}
+li {
+  font-size: bold;
+}
+a {
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+   color: rgb(37, 10, 10);
+}
+.section-up {
+  color: navajowhite;
+  text-align: center;
+  justify-content: space-between;
+}
+.f-h {
+  font-size: 25px;
+}
+.f-p {
+  border-radius: 15px;
+  padding: 6px;
+  text-align: center;
+  font-size: 10px;
+
+  margin-left: 480px;
+  margin-right: 480px;
+  justify-content: center;
+  border: 1px solid white;
+  padding-top: 5px;
+}
+.s-p {
+  font-size: 10px;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+.t-p {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  align-items: center;
+  font-size: 16px;
+}
+.button-1 {
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  color: navy;
+  background-color: navajowhite;
+}
+.button-2 {
+  border: none;
+  border-radius: 10px;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  background-color: navajowhite;
+}
+.section-down {
+  text-align: center;
+  justify-content: space-between;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.div-down {
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-radius: 10px;
+}
+.img-med {
+  background-color: red;
+  width: 300px;
+  height: 300px;
+  border: 25px;
+}
+.img-whine {
+  background-color: green;
+  width: 600px;
+  height: 300px;
+  border: 25px;
+}
+option{
+  border: none;
+}
